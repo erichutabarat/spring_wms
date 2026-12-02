@@ -1,4 +1,4 @@
-package com.wmsbackend.id.security;
+package com.wmsbackend.id.config;
 
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -12,6 +12,8 @@ import org.springframework.security.crypto.password.PasswordEncoder;
 import org.springframework.security.web.SecurityFilterChain;
 import org.springframework.security.web.authentication.HttpStatusEntryPoint;
 import org.springframework.security.web.authentication.UsernamePasswordAuthenticationFilter;
+
+import com.wmsbackend.id.security.JwtAuthenticationFilter;
 
 @Configuration
 @EnableWebSecurity
